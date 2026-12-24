@@ -1,16 +1,16 @@
-:root{color-scheme:dark}
+:root{color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;background:#0B0B0F;color:#E9E9EE;font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+body{margin:0;background:#FFFFFF;color:#0E1533;font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
 main{max-width:720px;margin:0 auto;padding:48px 22px 80px}
-a{color:#C8FF3E}
-h1{font-size:34px;line-height:1.15;margin:0 0 6px;color:#fff}
-h2{font-size:20px;margin:36px 0 8px;color:#fff}
-.brand{font-weight:700;color:#C8FF3E;text-decoration:none;font-size:20px;letter-spacing:-.01em}
-.meta{color:#8A8A96;font-size:14px;margin-bottom:28px}
+a{color:#2E54FF}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px;color:#0E1533}
+h2{font-size:20px;margin:36px 0 8px;color:#0E1533}
+.brand{font-weight:700;color:#2E54FF;text-decoration:none;font-size:20px;letter-spacing:-.01em}
+.meta{color:#656F92;font-size:14px;margin-bottom:28px}
 nav{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 40px;font-size:15px}
-nav a{color:#B5B5C0;text-decoration:none}
-nav a:hover{color:#fff}
+nav a{color:#4B557A;text-decoration:none}
+nav a:hover{color:#2E54FF}
 ul{padding-left:20px}
 li{margin:4px 0}
-.box{background:#17171D;border-radius:14px;padding:18px 20px;margin:20px 0}
-footer{margin-top:56px;color:#6E6E7A;font-size:14px}
+.box{background:#F0F3FF;border-radius:14px;padding:18px 20px;margin:20px 0}
+footer{margin-top:56px;color:#656F92;font-size:14px}
